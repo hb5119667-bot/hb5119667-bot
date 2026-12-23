@@ -1,16 +1,13 @@
-## Hi there 👋
+# AITool | أدوات كتابة عربية
 
-<!--
-**hb5119667-bot/hb5119667-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+أعمل على AITool، نموذج أولي لأداة تساعد على إعادة صياغة النصوص العربية.
 
-Here are some ideas to get you started:
+## الحالة
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+قيد التطوير.
+
+## English
+
+I’m building AITool, an Arabic text-rewriting prototype.
+
+Status: In development.
